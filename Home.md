@@ -14,7 +14,7 @@ Which file extensions did you enable linting, and which bears were used?
 
 | Ext.  | Bears used
 | ----- | -----------
-| .*    | FilenameBear, InvalidLinkBear, LineCountBear, LineLengthBear, SpaceConsistencyBear
+| .*    | 
 | .yml  | YAMLLintBear, LineLengthBear
 | .md   |MarkdownBear, LineLengthBear
 | .rst  |
